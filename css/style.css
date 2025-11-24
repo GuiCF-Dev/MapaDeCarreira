@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --corPrimaria: #19295d;
+  --corSecundaria: #06b6d4;
+  --corTerciaria: #3b82f6;
+  --textoClaro: #ffffff;
+  --textoEscuro: #1e293b;
+  --textoCinza: #64748b;
+  --fundoPrincipal: #ffffff;
+  --fundoCorpo: #f8fafc;
+  --bordaSuave: #e2e8f0;
+  --destaqueClaro: #f1f5f9;
+  --sombraSuave: rgba(30, 64, 175, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #e2e8f0;
+  padding: 20px;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#folha {
+  max-width: 1100px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--fundoPrincipal);
+  box-shadow: 0 6px 24px var(--sombraSuave);
+  margin: 0 auto;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  background: var(--corPrimaria);
+  color: var(--textoClaro);
+  padding: 45px 40px;
+}
+
+#perfil {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--textoClaro);
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#info {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+#info h1 {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--textoClaro);
+  margin-bottom: 10px;
+  letter-spacing: -0.4px;
+}
+
+#info h2 {
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--textoClaro);
+  opacity: 0.95;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+#info .text-link {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--textoClaro);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 3px;
+  align-self: flex-start;
+  transition: border-bottom 0.2s ease;
+}
+
+#info .text-link:hover {
+  border-bottom-color: var(--textoClaro);
+}
+
+#contato {
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  align-self: flex-start;
+  align-items: flex-end;
+}
+
+#contato a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--textoClaro);
+  font-weight: 500;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.2s ease;
+}
+
+.icone {
+  display: block;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+#contato img[src$=".png"],
+#contato img[src$=".svg"] {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+#contato a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+main {
+  padding: 45px;
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--fundoCorpo);
+}
+
+#apresentacao h3,
+#mapaCarreira h3,
+#skills h3 {
+  font-size: 26px;
+  text-transform: none;
+  font-weight: 700;
+  color: var(--corPrimaria);
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(90deg, var(--corPrimaria) 0%, var(--corSecundaria) 100%);
+  margin-bottom: 28px;
+  width: 100%;
+  border-radius: 2px;
+}
+
+p {
+  color: var(--textoEscuro);
+  font-weight: 400;
+  line-height: 1.75;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
+#btn {
+  text-decoration: none;
+  border: 2px solid var(--corSecundaria);
+  background: var(--corSecundaria);
+  border-radius: 10px;
+  cursor: pointer;
+  width: 210px;
+  padding: 14px 22px;
+  text-align: center;
+  transition: all 0.3s ease;
+  margin-top: 22px;
+  box-shadow: 0 2px 8px rgba(6, 182, 212, 0.2);
+}
+
+#btn a {
+  text-decoration: none;
+  color: var(--textoClaro);
+  font-weight: 600;
+  display: block;
+  font-size: 14px;
+}
+
+#btn:hover {
+  background: var(--fundoPrincipal);
+  border-color: var(--corPrimaria);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.2);
+}
+
+#btn:hover a {
+  color: var(--corPrimaria);
+}
+
+#mapaCarreiraSkills {
+  display: flex;
+  gap: 45px;
+  margin-top: 35px;
+}
+
+#mapaCarreira {
+  flex: 3;
+}
+
+#skills {
+  flex: 1;
+  background-color: var(--fundoPrincipal);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid var(--bordaSuave);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+#mapaCarreira #estagiario,
+#mapaCarreira #junior,
+#mapaCarreira #pleno,
+#mapaCarreira #senior {
+  margin-bottom: 35px;
+  padding: 25px;
+  background: var(--fundoPrincipal);
+  border-radius: 10px;
+  border-left: 4px solid var(--corSecundaria);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+#mapaCarreira #estagiario h3,
+#mapaCarreira #junior h3,
+#mapaCarreira #pleno h3,
+#mapaCarreira #senior h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--corSecundaria);
+  margin: 0 0 18px 0;
+  letter-spacing: -0.2px;
+}
+
+#mapaCarreira article p {
+  color: var(--textoEscuro);
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.skills h3 {
+  margin: 22px 0 14px 0;
+  font-size: 19px;
+  color: var(--corPrimaria);
+  font-weight: 600;
+}
+
+.softSkills {
+  list-style: none;
+  line-height: 1.9;
+  padding-left: 0;
+  color: var(--textoEscuro);
+  margin-bottom: 22px;
+}
+
+.softSkills li {
+  padding: 7px 0;
+  padding-left: 24px;
+  position: relative;
+  font-size: 14px;
+  color: var(--textoEscuro);
+}
+
+.softSkills li::before {
+  content: "▸";
+  color: var(--corSecundaria);
+  font-weight: bold;
+  display: inline-block;
+  position: absolute;
+  left: 0;
+  font-size: 16px;
+}
+
+.skills h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 28px 0 14px 0;
+  color: var(--corPrimaria);
+}
+
+.mapApredizado {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.mapApredizado li {
+  background: var(--corPrimaria);
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--textoClaro);
+  font-weight: 500;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.mapApredizado li:hover {
+  transform: translateY(-2px);
+  background: var(--corTerciaria);
+}
+
+#skills .linha {
+  height: 2px;
+  width: 80%;
+  background: linear-gradient(90deg, var(--corPrimaria) 0%, transparent 100%);
+  margin: 10px 0 22px 0;
+  border-radius: 2px;
+}
+
+#skills p {
+  font-size: 14px;
+  margin-bottom: 28px;
+  color: var(--textoCinza);
+}
+
+#linguagensFerramentas h4 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--corPrimaria);
+  margin-bottom: 18px;
+}
+
+#linguagensFerramentas h5 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--textoEscuro);
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+.barBoeder {
+  margin-bottom: 18px;
+  border: 1px solid var(--bordaSuave);
+  background-color: var(--destaqueClaro);
+  border-radius: 8px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--corSecundaria) 0%, var(--corTerciaria) 100%);
+  border-radius: 7px;
+  transition: width 0.6s ease;
+}
+
+#outrasSkills {
+  margin-top: 38px;
+}
+
+#outrasSkills h3,
+#idiomas h3 {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--corPrimaria);
+  margin-bottom: 16px;
+}
+
+#others {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#others li {
+  background: var(--fundoPrincipal);
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--textoEscuro);
+  font-weight: 500;
+  border: 1.5px solid var(--bordaSuave);
+  transition: all 0.2s ease;
+}
+
+#others li:hover {
+  border-color: var(--corSecundaria);
+  color: var(--corPrimaria);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  #folha {
+    width: 100%;
+    margin: 0;
+    border-radius: 12px;
+  }
+
+  header {
+    flex-direction: column;
+    padding: 35px 25px;
+    gap: 25px;
+    text-align: center;
+  }
+
+  #perfil {
+    margin: 0;
+    width: 110px;
+    height: 110px;
+  }
+
+  #info {
+    align-items: center;
+    text-align: center;
+  }
+
+  #info h1 {
+    font-size: 28px;
+  }
+
+  #info h2 {
+    font-size: 17px;
+  }
+
+  #info .text-link {
+    align-self: center;
+    font-size: 14px;
+  }
+
+  #contato {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    width: 100%;
+  }
+
+  main {
+    padding: 30px 25px;
+  }
+
+  #apresentacao {
+    margin-top: 15px;
+  }
+
+  #apresentacao h3,
+  #mapaCarreira h3,
+  #skills h3 {
+    font-size: 22px;
+  }
+
+  #btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #mapaCarreiraSkills {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  #skills {
+    padding: 25px;
+  }
+
+  #skills .linha {
+    width: 100%;
+  }
+
+  .softSkills {
+    padding-left: 0;
+  }
+
+  .mapApredizado {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  #outrasSkills h3,
+  #idiomas h3 {
+    font-size: 17px;
+  }
+}
